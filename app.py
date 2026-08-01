@@ -121,7 +121,6 @@ def run_model(model: Hybrid_Expert, img_bytes: bytes) -> dict:
         },
     }
 
-
 # ── Flask ─────────────────────────────────────────────────────────────────────
 app = Flask(__name__, static_folder="static")
 CORS(app)

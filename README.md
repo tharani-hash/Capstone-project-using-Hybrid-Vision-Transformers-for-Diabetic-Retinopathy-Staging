@@ -8,7 +8,7 @@ A deep learning framework that combines **Fundus** and **OCT (Optical Coherence 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 - [Overview](#overview)
 - [Architecture](#architecture)
 - [Features](#features)
@@ -21,7 +21,7 @@ A deep learning framework that combines **Fundus** and **OCT (Optical Coherence 
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 Diabetic retinopathy (DR) is a leading cause of blindness in working-age adults. Early detection and accurate staging are critical for intervention. This project implements a **3-stage training framework** that:
 
@@ -36,7 +36,7 @@ Diabetic retinopathy (DR) is a leading cause of blindness in working-age adults.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### Component 1: Expert Models (HViT-Small)
 Separate experts for each modality:
@@ -82,7 +82,7 @@ Fused Logits     ┘
 
 ---
 
-## ✨ Features
+## Features
 
 - ✅ **Multi-modal fusion** with cross-attention
 - ✅ **Multi-task learning** (DME + DR simultaneous prediction)
@@ -97,7 +97,7 @@ Fused Logits     ┘
 
 ---
 
-## 📦 Installation
+##  Installation
 
 ### Quick Start
 ```bash
@@ -121,7 +121,7 @@ See [setup_instructions.md](setup_instructions.md) for detailed setup.
 
 ---
 
-## 📊 Dataset Preparation
+## Dataset Preparation
 
 ### Directory Structure
 ```
@@ -166,7 +166,7 @@ project-root/
 
 ---
 
-## 🚀 Usage
+##  Usage
 
 ### Training
 
@@ -269,7 +269,7 @@ results_df.to_csv("predictions.csv", index=False)
 
 ---
 
-## 📈 Results
+##  Results
 
 ### Evaluation Metrics
 
@@ -318,7 +318,7 @@ DR Confusion Matrix:
 
 ---
 
-## 💾 Model Weights
+## Model Weights
 
 Trained weights are saved automatically to `OUT_DIR`:
 
@@ -343,7 +343,7 @@ meta_dr.load_state_dict(torch.load("meta_dr.pth"))
 
 ---
 
-## 🔧 Troubleshooting
+##Troubleshooting
 
 | Issue | Solution |
 |-------|----------|
@@ -355,18 +355,18 @@ meta_dr.load_state_dict(torch.load("meta_dr.pth"))
 
 ---
 
-## 📚 References
+#  References
 
-### Papers
+# Papers
 - Dosovitskiy et al., "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale" (ViT)
 - Tan & Le, "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks"
 - Vaswani et al., "Attention is All You Need" (Transformers)
 
-### Datasets
+# Datasets
 - [Kaggle Diabetic Retinopathy Detection](https://www.kaggle.com/c/diabetic-retinopathy-detection)
 - [OCT Images for Diabetic Macular Edema](https://www.kaggle.com/datasets/)
 
-### Libraries
+#Libraries
 - PyTorch: https://pytorch.org/
 - TIMM: https://github.com/rwightman/pytorch-image-models
 - EinOps: https://github.com/arogozhnikov/einops
@@ -375,13 +375,13 @@ meta_dr.load_state_dict(torch.load("meta_dr.pth"))
 
 ---
 
-## 📄 License
+# License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
+#Acknowledgments
 
 - Kaggle community for datasets and inspiration
 - PyTorch and TIMM maintainers for excellent libraries

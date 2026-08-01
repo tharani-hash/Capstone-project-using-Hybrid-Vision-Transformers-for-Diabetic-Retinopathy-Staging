@@ -11,7 +11,7 @@ This project implements a **Dual-Level Hybrid Fusion Framework** combining Fundu
 - 8GB+ RAM
 - 20GB+ storage for datasets
 
-## Installation
+##Installation
 
 ### 1. Clone the Repository
 ```bash
